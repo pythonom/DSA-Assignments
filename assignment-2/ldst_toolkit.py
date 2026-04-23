@@ -39,11 +39,11 @@ da = DynamicArray()
 
 for i in range(11):
     da.append(i)
-    print(da)
+    print(f"array{i}",da)
 
-print(da.pop())
-print(da.pop())
-print(da.pop())
+print("Poped", da.pop())
+print("Poped", da.pop())
+print("Poped", da.pop())
 
 ########################################
 # LinkedList
@@ -98,19 +98,22 @@ class SinglyLinkedList:
             temp = temp.next
         print("None")
 
-print("####Linked List Operations####")
+print("\n####Linked List Operations####\n")
 ll = SinglyLinkedList()
 
+print("insertion at begin")
 ll.insert_at_beginning(3)
 ll.insert_at_beginning(2)
 ll.insert_at_beginning(1)
 ll.traverse()
 
+print("insertion at end")
 ll.insert_at_end(4)
 ll.insert_at_end(5)
 ll.insert_at_end(6)
 ll.traverse()
 
+print("Delete")
 ll.delete_by_value(3)
 ll.traverse()
 
@@ -193,6 +196,7 @@ class DoublyLinkedList:
 
 dll = DoublyLinkedList()
 
+print("insertion")
 dll.insert_at_end(10)
 dll.insert_at_end(20)
 dll.insert_at_end(30)
@@ -203,6 +207,7 @@ dll.traverse()
 dll.insert_after_node(20, 25)
 dll.traverse()
 
+print("delete")
 dll.delete_at_position(1)
 dll.traverse()
 
@@ -247,7 +252,7 @@ class Stack:
         return self.head is None
 
 
-print("####STACK ADT USING SINGLY LINKED LIST####")
+print("\n####STACK ADT USING SINGLY LINKED LIST####\n")
 s = Stack()
 
 s.push(10)
@@ -255,8 +260,8 @@ s.push(20)
 s.push(30)
 
 s.display()
-print(s.peek())
-print(s.pop())
+print("peek", s.peek())
+print("pop", s.pop())
 s.display()
 
 # QUEUE
@@ -302,7 +307,7 @@ class Queue:
             temp = temp.next
         print("None")
 
-print("#### QUEUE ####")
+print("\n#### QUEUE ####\n")
 q = Queue()
 
 q.enqueue(10)
@@ -315,6 +320,7 @@ print(q.dequeue())
 q.display()
 
 ###############################
+print("\n#########################\n")
 
 def is_balanced(expr):
     stack = Stack()

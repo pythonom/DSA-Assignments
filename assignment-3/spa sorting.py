@@ -116,4 +116,4 @@ elif inp_1 == 3:
 else:
     print("Please enter a valid input, please try again.")
 
-print(time.process_time())
+print("Time Taken", time.process_time(), "ms")
